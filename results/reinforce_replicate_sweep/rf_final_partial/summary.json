@@ -1,0 +1,20 @@
+{
+  "algorithm": "REINFORCE",
+  "hardware": "Tesla T4",
+  "agent_steps": 3926040,
+  "frames": 15704160,
+  "updates": 530,
+  "episodes": 4240,
+  "minutes": 111.5,
+  "steps_per_s": 586.9,
+  "final_reward_100": -20.13,
+  "first_reached": {
+    "-10": null,
+    "0": null,
+    "18": null,
+    "19": null,
+    "19.5": null,
+    "20": null
+  },
+  "finished": false
+}

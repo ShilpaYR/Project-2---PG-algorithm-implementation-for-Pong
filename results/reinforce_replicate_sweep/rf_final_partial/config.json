@@ -1,0 +1,23 @@
+{
+  "name": "rf_final",
+  "out": "/content/drive/MyDrive/CMPE260_P2/runs",
+  "seed": 0,
+  "device": "auto",
+  "max_steps": 5000000,
+  "stop_reward": 19.5,
+  "episodes_per_update": 8,
+  "lr": 0.0005,
+  "gamma": 0.99,
+  "entropy_coef": 0.01,
+  "max_grad_norm": 0.0,
+  "normalize_returns": 1,
+  "reset_on_point": 1,
+  "chunk": 512,
+  "ckpt_minutes": 10.0,
+  "no_resume": false,
+  "sync": false,
+  "env_id": "PongNoFrameskip-v4",
+  "frame_skip": 4,
+  "frame_stack": 4,
+  "noop_max": 0
+}
